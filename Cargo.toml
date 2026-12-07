@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-livestorm"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Livestorm API v1 client for Laravel for Rust: events, sessions, registrations, people, chat, questions, recordings and webhooks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-livestorm"
+keywords = ["laravel", "livestorm", "webinar", "events", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
