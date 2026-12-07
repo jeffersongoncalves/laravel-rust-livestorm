@@ -2,6 +2,10 @@
 
 # Laravel Rust Livestorm
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-livestorm?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-livestorm/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-livestorm/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-livestorm/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-livestorm?style=flat-square)](LICENSE.md)
+
 [Livestorm](https://livestorm.co/) API v1 client for [Laravel for Rust](https://laravel.com/rust): organization, events, sessions, registrations, people, chat messages, questions, recordings and webhooks.
 
 Rust port of [jeffersongoncalves/laravel-livestorm](https://github.com/jeffersongoncalves/laravel-livestorm). The PHP package logs and returns `null`, `[]` or `false` on failure and throws only on 401; here every failure is an `Err`, with `LivestormError::Authentication` for 401.
