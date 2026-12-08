@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-livestorm"
+name = "jeffersongoncalves-laravel-rust-livestorm"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Livestorm API v1 client for Laravel for Rust: events, sessions, r
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-livestorm"
 keywords = ["laravel", "livestorm", "webinar", "events", "api-client"]
+
+[lib]
+name = "laravel_rust_livestorm"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
