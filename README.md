@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-livestorm](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-livestorm = { git = "https://github.com/jeffersongoncalves/laravel-rust-livestorm" }
+laravel-rust-livestorm = "0.1"
 ```
 
 ```rust
